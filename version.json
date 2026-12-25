@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "1.8",
- "apk": "Fireflee-1.8.apk",
- "size": 5378700,
- "sha256": "f441d15354233d7c8176bb641b5cdda95df1e0fbd87e60fb9217ca82d604f36a",
- "text": "Built-in updates"
+ "code": 13,
+ "name": "1.9",
+ "apk": "Fireflee-1.9.apk",
+ "size": 5382796,
+ "sha256": "8dd3273e6d22892f5f11b4105acae69c2aa9e7c4353153d4187870d9fd97ec40",
+ "text": "Wolves run around things, no more overlapping text"
 }
