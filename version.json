@@ -1,8 +1,8 @@
 {
- "code": 17,
- "name": "2.2.1",
- "apk": "Fireflee-2.2.1.apk",
- "size": 6537868,
- "sha256": "643a42cf01ebc1d4c2ac88e4826799cc60eafecb9a10ac1c646257ecdaf86fe0",
- "text": "Fixed: landing on the edge of a roof no longer launches you off the map"
+ "code": 18,
+ "name": "2.3",
+ "apk": "Fireflee-2.3.apk",
+ "size": 6570636,
+ "sha256": "1044806c53dd39c55f9bf710d43ec0a4c7e93f20ea13d0ea3b6df315ef90ed3a",
+ "text": "New power-up: the Rocket Booster shoots you hundreds of meters ahead"
 }
