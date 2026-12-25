@@ -1,8 +1,8 @@
 {
- "code": 16,
- "name": "2.2",
- "apk": "Fireflee-2.2.apk",
+ "code": 17,
+ "name": "2.2.1",
+ "apk": "Fireflee-2.2.1.apk",
  "size": 6537868,
- "sha256": "14eae781a88ef6919555bbaee7fa4510d11687bb2fbfca34ced820d240bbda9d",
- "text": "16 new worlds, a surfboard and new enemies"
+ "sha256": "643a42cf01ebc1d4c2ac88e4826799cc60eafecb9a10ac1c646257ecdaf86fe0",
+ "text": "Fixed: landing on the edge of a roof no longer launches you off the map"
 }
