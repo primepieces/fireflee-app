@@ -1,8 +1,8 @@
 {
- "code": 13,
- "name": "1.9",
- "apk": "Fireflee-1.9.apk",
- "size": 5382796,
- "sha256": "8dd3273e6d22892f5f11b4105acae69c2aa9e7c4353153d4187870d9fd97ec40",
- "text": "Wolves run around things, no more overlapping text"
+ "code": 14,
+ "name": "2.0",
+ "apk": "Fireflee-2.0.apk",
+ "size": 5419660,
+ "sha256": "47435ae9984a1da5976418ea2063b6b99242e977b7f3f4a99a06783b735813a2",
+ "text": "See every rider, hat, board and flame at a glance. Cleaner upgrades, wolves stay on the ground."
 }
