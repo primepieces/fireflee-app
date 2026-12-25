@@ -1,8 +1,8 @@
 {
- "code": 19,
- "name": "2.3.1",
- "apk": "Fireflee-2.3.1.apk",
- "size": 6574732,
- "sha256": "e26bf82de07fe4d25e2097b90547027f7b81811ded6d3f12499a353468e0c4ec",
- "text": "Fixes: no more flying through beams and logs, straight logo, safer saves"
+ "code": 20,
+ "name": "2.4",
+ "apk": "Fireflee-2.4.apk",
+ "size": 6587020,
+ "sha256": "d81d4b92cd0ee9183f98aebf00504c56db1cfc67a29b9d57a98de8f03bf5f649",
+ "text": "Boss levels: farm flames, ram four giants. The Daily Run is gone."
 }
