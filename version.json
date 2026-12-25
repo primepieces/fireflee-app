@@ -1,8 +1,8 @@
 {
- "code": 18,
- "name": "2.3",
- "apk": "Fireflee-2.3.apk",
- "size": 6570636,
- "sha256": "1044806c53dd39c55f9bf710d43ec0a4c7e93f20ea13d0ea3b6df315ef90ed3a",
- "text": "New power-up: the Rocket Booster shoots you hundreds of meters ahead"
+ "code": 19,
+ "name": "2.3.1",
+ "apk": "Fireflee-2.3.1.apk",
+ "size": 6574732,
+ "sha256": "e26bf82de07fe4d25e2097b90547027f7b81811ded6d3f12499a353468e0c4ec",
+ "text": "Fixes: no more flying through beams and logs, straight logo, safer saves"
 }
