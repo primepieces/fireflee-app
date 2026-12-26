@@ -1,8 +1,8 @@
 {
- "code": 23,
- "name": "2.5.2",
- "apk": "Fireflee-2.5.2.apk",
- "size": 6611596,
- "sha256": "93f942ed14eae669ada56d81d7376f696625203d78ea4b22e75f1033009f0ce2",
- "text": "Sharper steering in the air: jumps, wings, booster and canyon"
+ "code": 24,
+ "name": "2.6",
+ "apk": "Fireflee-2.6.apk",
+ "size": 9167500,
+ "sha256": "d40aa68e88e239cdb2c8acaa9f0860d195960ed8cd17c7896efdb344b3f40bed",
+ "text": "100 worlds, swords, axes, 1v1 challenges and a cleaner look"
 }
