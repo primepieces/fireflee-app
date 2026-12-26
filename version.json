@@ -1,8 +1,8 @@
 {
- "code": 28,
- "name": "2.8.1",
- "apk": "Fireflee-2.8.1.apk",
- "size": 10273420,
- "sha256": "24a9f27711f557195d88e1186e6ff6d0f2be7fc2e6383eeacdcc653307e6ddb0",
- "text": "Head Start is much stronger: +100 m at level 1, up to +300 m at level 5."
+ "code": 29,
+ "name": "2.9",
+ "apk": "Fireflee-2.9.apk",
+ "size": 10691212,
+ "sha256": "dda0f1af6fa823343cfbc1db0dec88695dd8175dff8cf8a19667e91a4366214d",
+ "text": "New rider Corvin the raven, world-themed crystal stairs, smoother flying"
 }
