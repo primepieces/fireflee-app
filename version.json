@@ -1,8 +1,8 @@
 {
- "code": 29,
- "name": "2.9",
- "apk": "Fireflee-2.9.apk",
- "size": 10691212,
- "sha256": "dda0f1af6fa823343cfbc1db0dec88695dd8175dff8cf8a19667e91a4366214d",
- "text": "New rider Corvin the raven, world-themed crystal stairs, smoother flying"
+ "code": 30,
+ "name": "3.0",
+ "apk": "Fireflee-3.0.apk",
+ "size": 10699404,
+ "sha256": "0ef0a29c4fdbf228efa37f94d3f53fc3df7acf4b245de0b5d425d60a10ea1a50",
+ "text": "Every board now has its own abilities, plus a second one you pick. New chests and workshop view."
 }
