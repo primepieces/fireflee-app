@@ -1,8 +1,8 @@
 {
- "code": 21,
- "name": "2.5",
- "apk": "Fireflee-2.5.apk",
+ "code": 22,
+ "name": "2.5.1",
+ "apk": "Fireflee-2.5.1.apk",
  "size": 6611596,
- "sha256": "bc57538229cb0866515fb3938af4a4d5e997df2799b2dabfee5d26084c9b3be8",
- "text": "Board skins and trails, weather and night, endless missions, Friends leaderboard"
+ "sha256": "6bd6fc4753c714bf594606fc7181004d7cbaa66ddb17ef7a263666c4cd76783c",
+ "text": "Sharper steering, bigger sparks, jump over giants' rocks"
 }
