@@ -1,8 +1,8 @@
 {
- "code": 20,
- "name": "2.4",
- "apk": "Fireflee-2.4.apk",
- "size": 6587020,
- "sha256": "d81d4b92cd0ee9183f98aebf00504c56db1cfc67a29b9d57a98de8f03bf5f649",
- "text": "Boss levels: farm flames, ram four giants. The Daily Run is gone."
+ "code": 21,
+ "name": "2.5",
+ "apk": "Fireflee-2.5.apk",
+ "size": 6611596,
+ "sha256": "bc57538229cb0866515fb3938af4a4d5e997df2799b2dabfee5d26084c9b3be8",
+ "text": "Board skins and trails, weather and night, endless missions, Friends leaderboard"
 }
