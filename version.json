@@ -1,8 +1,8 @@
 {
- "code": 32,
- "name": "3.2",
- "apk": "Fireflee-3.2.apk",
+ "code": 33,
+ "name": "3.3",
+ "apk": "Fireflee-3.3.apk",
  "size": 10924684,
- "sha256": "86d12c089aad9f12cd44c458cc981ab0228cf218876d132bd84fec5dc477a788",
- "text": "Boss fights now drop big flames in the giant's color, and you dive onto enemies while flying"
+ "sha256": "bda5a714d1e5ff6130b445dc0096d574f7b6a411ff0bbd089e87a76ad6b1af16",
+ "text": "Calmer weather and turbo colors. Big flames only in the big boss fights, sparks and crystals everywhere else"
 }
