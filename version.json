@@ -1,8 +1,8 @@
 {
- "code": 27,
- "name": "2.8",
- "apk": "Fireflee-2.8.apk",
+ "code": 28,
+ "name": "2.8.1",
+ "apk": "Fireflee-2.8.1.apk",
  "size": 10273420,
- "sha256": "43415156608967b9cfd1e65bb9a1780e3b2d414cd6178496cbd8f8709ec0a642",
- "text": "Bosses inside the worlds, crystal stairs, a wall ride and 53 new cosmetics"
+ "sha256": "24a9f27711f557195d88e1186e6ff6d0f2be7fc2e6383eeacdcc653307e6ddb0",
+ "text": "Head Start is much stronger: +100 m at level 1, up to +300 m at level 5."
 }
