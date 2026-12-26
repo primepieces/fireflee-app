@@ -1,8 +1,8 @@
 {
- "code": 26,
- "name": "2.7.1",
- "apk": "Fireflee-2.7.1.apk",
- "size": 9441932,
- "sha256": "f2f5549eef83bc4c295d14f6cd6f98ae3da855277a915a4b389d5a3d95c643af",
- "text": "Every world gets its own giant, and the update bar fills up properly"
+ "code": 27,
+ "name": "2.8",
+ "apk": "Fireflee-2.8.apk",
+ "size": 10273420,
+ "sha256": "43415156608967b9cfd1e65bb9a1780e3b2d414cd6178496cbd8f8709ec0a642",
+ "text": "Bosses inside the worlds, crystal stairs, a wall ride and 53 new cosmetics"
 }
