@@ -1,8 +1,8 @@
 {
- "code": 25,
- "name": "2.7",
- "apk": "Fireflee-2.7.apk",
- "size": 9421452,
- "sha256": "f92bd6f22e013d3b92d18551a89db44af908351ecb917e973ac3f81b0c2a0d77",
- "text": "Ride animals, swing on ropes, loop tunnels, dive and roll a giant snowball"
+ "code": 26,
+ "name": "2.7.1",
+ "apk": "Fireflee-2.7.1.apk",
+ "size": 9441932,
+ "sha256": "f2f5549eef83bc4c295d14f6cd6f98ae3da855277a915a4b389d5a3d95c643af",
+ "text": "Every world gets its own giant, and the update bar fills up properly"
 }
