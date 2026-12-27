@@ -1,8 +1,8 @@
 {
- "code": 36,
- "name": "3.6",
- "apk": "Fireflee-3.6.apk",
- "size": 11109004,
- "sha256": "095692dec2b0be8984b86403f618eb001a1c7d1f30e0a9f1d9d09da998fbd170",
- "text": "Higher ramp jumps, enemies that reach you in the air, and obstacles right on your line"
+ "code": 37,
+ "name": "3.7",
+ "apk": "Fireflee-3.7.apk",
+ "size": 11125388,
+ "sha256": "82fb26aed67a587f0c1ca0d0329a183bc7faf696e55dfe1b6b06c90a68e822f1",
+ "text": "More variety: canyons, ridges and open slopes, a landmark scene in each of the first 16 worlds, new obstacles and changing light."
 }
