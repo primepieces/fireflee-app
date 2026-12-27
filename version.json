@@ -1,8 +1,8 @@
 {
- "code": 35,
- "name": "3.5",
- "apk": "Fireflee-3.5.apk",
- "size": 11104908,
- "sha256": "fd2305fe552873b5db5809712b8d68ca76081329587812af25e8a0753561caa4",
- "text": "Sharper rider in the Locker, on the home screen and on your run card, and the halo sits closer to the head."
+ "code": 36,
+ "name": "3.6",
+ "apk": "Fireflee-3.6.apk",
+ "size": 11109004,
+ "sha256": "095692dec2b0be8984b86403f618eb001a1c7d1f30e0a9f1d9d09da998fbd170",
+ "text": "Higher ramp jumps, enemies that reach you in the air, and obstacles right on your line"
 }
