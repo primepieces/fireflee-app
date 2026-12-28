@@ -1,8 +1,8 @@
 {
- "code": 42,
- "name": "5.0.1",
- "apk": "Fireflee-5.0.1.apk",
+ "code": 43,
+ "name": "5.0.2",
+ "apk": "Fireflee-5.0.2.apk",
  "size": 16085644,
- "sha256": "2ce1336d385ce5e91f7af3f73d8e09e93c4c20cd78c2eee4f964fcf4d1e6fd75",
- "text": "Home screen: dark background and menu bar now show right from the start"
+ "sha256": "0c7ac632e573ac3558177c2116f0cd46c17693063adfa33ca4f80c2647e3d058",
+ "text": "Everything in your camp now shows on the home screen"
 }
