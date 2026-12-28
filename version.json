@@ -1,8 +1,8 @@
 {
- "code": 52,
- "name": "5.1",
- "apk": "Fireflee-5.1.apk",
+ "code": 53,
+ "name": "5.1.1",
+ "apk": "Fireflee-5.1.1.apk",
  "size": 16556684,
- "sha256": "b207831f01d45c1334e26e9b517443c3c820c6ce3192bc675e5106ba8fb798b6",
- "text": "New crystal-cut look for the whole game, from the lettering to every button"
+ "sha256": "193835fbbd5e04790a7ee545455b91a1f00259763207583437d260bfe45e5fc7",
+ "text": "Smoother rides and menus: fixes stutters and freezes"
 }
