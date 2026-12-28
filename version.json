@@ -1,8 +1,8 @@
 {
- "code": 43,
- "name": "5.0.2",
- "apk": "Fireflee-5.0.2.apk",
- "size": 16085644,
- "sha256": "0c7ac632e573ac3558177c2116f0cd46c17693063adfa33ca4f80c2647e3d058",
- "text": "Everything in your camp now shows on the home screen"
+ "code": 44,
+ "name": "5.0.3",
+ "apk": "Fireflee-5.0.3.apk",
+ "size": 16089740,
+ "sha256": "f9b5aebbe43d847a607f101083d2c000b8f8f35b158303eda5cfd9df5799854b",
+ "text": "Spin and move your camp, sharper menus, no more black flash"
 }
