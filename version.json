@@ -1,8 +1,8 @@
 {
- "code": 41,
- "name": "5.0",
- "apk": "Fireflee-5.0.apk",
+ "code": 42,
+ "name": "5.0.1",
+ "apk": "Fireflee-5.0.1.apk",
  "size": 16085644,
- "sha256": "7c387e48ccb551c13471e094eacfc5f8c2564b2e25a65c280eb867604c69f457",
- "text": "Co-op, eight modes, Season Pass, your own camp, emotes and a new look"
+ "sha256": "2ce1336d385ce5e91f7af3f73d8e09e93c4c20cd78c2eee4f964fcf4d1e6fd75",
+ "text": "Home screen: dark background and menu bar now show right from the start"
 }
