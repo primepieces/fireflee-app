@@ -1,8 +1,8 @@
 {
- "code": 50,
- "name": "5.0.9",
- "apk": "Fireflee-5.0.9.apk",
- "size": 16552588,
- "sha256": "98c4803ae3d6a53643c3e2c3049e3be997977fe546ffd5e2ba7430e77e9ec7a9",
- "text": "Sharper hero, power-ups and flames."
+ "code": 51,
+ "name": "5.0.10",
+ "apk": "Fireflee-5.0.10.apk",
+ "size": 16556684,
+ "sha256": "9453f1a9015895893ba6088a04d5e72ba1445d2dcf94fbaa77d665c3a96a9d6d",
+ "text": "Sharper flame and power-up icons at the bottom"
 }
