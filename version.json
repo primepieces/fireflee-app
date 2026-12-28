@@ -1,8 +1,8 @@
 {
- "code": 45,
- "name": "5.0.4",
- "apk": "Fireflee-5.0.4.apk",
- "size": 16089740,
- "sha256": "8a046d421866355bad6602f9cc7460b00fe806ff09f1d1af7b265ffafd9eea86",
- "text": "Cleaner menus, crew and results pages, small visual fixes"
+ "code": 46,
+ "name": "5.0.5",
+ "apk": "Fireflee-5.0.5.apk",
+ "size": 16102028,
+ "sha256": "01ce0bd356b4adc854c0915fb23171ed8759791cdc6663dfcbe2adf72e55adad",
+ "text": "14 worlds get their own giant landmark, smoother co-op partner"
 }
