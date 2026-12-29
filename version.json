@@ -1,8 +1,8 @@
 {
- "code": 58,
- "name": "5.4",
- "apk": "Avalanimals-5.4.apk",
+ "code": 59,
+ "name": "5.4.1",
+ "apk": "Avalanimals-5.4.1.apk",
  "size": 16683660,
- "sha256": "7361b7768c932c56a3f9c5b0568bec0e21309508c18ba80541ae85de90f23f63",
- "text": "Bright new look and a season pass you ride down"
+ "sha256": "8b710f8b459ef5a3cc53967e03e9e489f7de8f6f01b32a689df7520262e75304",
+ "text": "New rope rings, only real lava glows, clearer names in the Locker"
 }
