@@ -1,8 +1,8 @@
 {
- "code": 56,
- "name": "5.3",
- "apk": "Avalanimals-5.3.apk",
- "size": 16671372,
- "sha256": "5408ff8c16422ffb12b046cb63118d75089cf99c276e07e2da75daaa67ac5acc",
- "text": "Keep the boards from every world and ride them anywhere"
+ "code": 57,
+ "name": "5.3.1",
+ "apk": "Avalanimals-5.3.1.apk",
+ "size": 16675468,
+ "sha256": "fb544130fdfed974b677e57bf9cf52a251e94905fcea1d22b4160914fc446ca7",
+ "text": "Bosses block your way, smooth 60 fps, sharper long runs, cleaner menus"
 }
