@@ -1,8 +1,8 @@
 {
- "code": 59,
- "name": "5.4.1",
- "apk": "Avalanimals-5.4.1.apk",
+ "code": 60,
+ "name": "5.5",
+ "apk": "Avalanimals-5.5.apk",
  "size": 16683660,
- "sha256": "8b710f8b459ef5a3cc53967e03e9e489f7de8f6f01b32a689df7520262e75304",
- "text": "New rope rings, only real lava glows, clearer names in the Locker"
+ "sha256": "f4d0eebc8178f6e57f30a3d26a9371d2eba10c453af50f942af5f1cc5db08686",
+ "text": "New colors: plum, apricot and cream everywhere"
 }
