@@ -1,8 +1,8 @@
 {
- "code": 61,
- "name": "5.6",
- "apk": "Avalanimals-5.6.apk",
- "size": 16728716,
- "sha256": "f5aa53b5ccf2dfabde39eadca1125c9ad89b0407bdd10ef7c8849d41fe8cdc2d",
- "text": "Menus open without freezing, and a new snow globe loading screen with your own rider."
+ "code": 62,
+ "name": "5.6.1",
+ "apk": "Avalanimals-5.6.1.apk",
+ "size": 17249157,
+ "sha256": "e0ad8c38225e77d981c4675bccc606457d421fceb24f4603daa466fae138553a",
+ "text": "Starts much faster, straight into the snow globe, now with a loading bar."
 }
