@@ -1,8 +1,8 @@
 {
- "code": 60,
- "name": "5.5",
- "apk": "Avalanimals-5.5.apk",
- "size": 16683660,
- "sha256": "f4d0eebc8178f6e57f30a3d26a9371d2eba10c453af50f942af5f1cc5db08686",
- "text": "New colors: plum, apricot and cream everywhere"
+ "code": 61,
+ "name": "5.6",
+ "apk": "Avalanimals-5.6.apk",
+ "size": 16728716,
+ "sha256": "f5aa53b5ccf2dfabde39eadca1125c9ad89b0407bdd10ef7c8849d41fe8cdc2d",
+ "text": "Menus open without freezing, and a new snow globe loading screen with your own rider."
 }
