@@ -1,8 +1,8 @@
 {
- "code": 72,
- "name": "5.9.3",
- "apk": "Avalanimals-5.9.3.apk",
- "size": 19194905,
- "sha256": "56091dc5cf9ff2029a33adef75c3200d8fcf16fc6125ccc0281edefae19001c1",
- "text": "The start jingle now plays while the game loads"
+ "code": 73,
+ "name": "5.9.4",
+ "apk": "Avalanimals-5.9.4.apk",
+ "size": 19203097,
+ "sha256": "362de1f71325a6f420adbf42fa20c96cb4954aa8e6fbaca597034a6786de734d",
+ "text": "See your sparks when you ride on, finished missions show top right, and the Avalanche Ball grows in turbo too."
 }
