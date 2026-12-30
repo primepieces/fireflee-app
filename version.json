@@ -1,8 +1,8 @@
 {
- "code": 67,
- "name": "5.7.2",
- "apk": "Avalanimals-5.7.2.apk",
- "size": 18494341,
- "sha256": "ff458fc944124e750441bf15cf13aebbf0e9bd44cc1859e0e45fd550ff6f3353",
- "text": "Magnet now pulls everywhere: loops, walls, stairs and boss fights. Smoother first start."
+ "code": 68,
+ "name": "5.8",
+ "apk": "Avalanimals-5.8.apk",
+ "size": 18510809,
+ "sha256": "50ca9997092847e8dde95eee37c25557f155f35e7185877c7206b48f36bb2be1",
+ "text": "Nine new upgrades, a new upgrade page and a smooth loading screen"
 }
