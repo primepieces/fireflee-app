@@ -1,8 +1,8 @@
 {
- "code": 71,
- "name": "5.9.2",
- "apk": "Avalanimals-5.9.2.apk",
- "size": 18605017,
- "sha256": "e703b3a7d59fa9949ee0af6953176ba1a3d165e40d29769e48282ab2de072974",
- "text": "New start jingle when the campfire lights up"
+ "code": 72,
+ "name": "5.9.3",
+ "apk": "Avalanimals-5.9.3.apk",
+ "size": 19194905,
+ "sha256": "56091dc5cf9ff2029a33adef75c3200d8fcf16fc6125ccc0281edefae19001c1",
+ "text": "The start jingle now plays while the game loads"
 }
