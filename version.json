@@ -1,8 +1,8 @@
 {
- "code": 69,
- "name": "5.9",
- "apk": "Avalanimals-5.9.apk",
+ "code": 70,
+ "name": "5.9.1",
+ "apk": "Avalanimals-5.9.1.apk",
  "size": 18519001,
- "sha256": "fe5399b19b39aafffdac9793a67fbfcea9c6dcd189ac19c73a7058726454468b",
- "text": "The locker now opens up big when you scroll"
+ "sha256": "08dab25680788e86f44d547653402b38920dab108de3d87a3374b4fab0be186c",
+ "text": "Buy upgrades with one tap, clearer descriptions"
 }
