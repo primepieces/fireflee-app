@@ -1,8 +1,8 @@
 {
- "code": 74,
- "name": "5.9.5",
- "apk": "Avalanimals-5.9.5.apk",
+ "code": 75,
+ "name": "5.9.6",
+ "apk": "Avalanimals-5.9.6.apk",
  "size": 19252249,
- "sha256": "ac57e247cdb578c1d6a282427877ba1a106d16738b93029e11f8135adcd163d4",
- "text": "Power-ups now show as 3D symbols with a clean timer ring"
+ "sha256": "77887e324ccfe2ad5f258df3520029607432979fae93dd9a7b947533dcb7a686",
+ "text": "Eight clean single-color trails: white, black, red, yellow, green, blue, purple, pink"
 }
