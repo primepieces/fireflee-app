@@ -1,8 +1,8 @@
 {
- "code": 70,
- "name": "5.9.1",
- "apk": "Avalanimals-5.9.1.apk",
- "size": 18519001,
- "sha256": "08dab25680788e86f44d547653402b38920dab108de3d87a3374b4fab0be186c",
- "text": "Buy upgrades with one tap, clearer descriptions"
+ "code": 71,
+ "name": "5.9.2",
+ "apk": "Avalanimals-5.9.2.apk",
+ "size": 18605017,
+ "sha256": "e703b3a7d59fa9949ee0af6953176ba1a3d165e40d29769e48282ab2de072974",
+ "text": "New start jingle when the campfire lights up"
 }
