@@ -1,8 +1,8 @@
 {
- "code": 65,
- "name": "5.7",
- "apk": "Avalanimals-5.7.apk",
+ "code": 66,
+ "name": "5.7.1",
+ "apk": "Avalanimals-5.7.1.apk",
  "size": 18494341,
- "sha256": "192c3e23f6883fd4008a86200db2a9bdb0a6d1e99994ea961c940342570c3ea6",
- "text": "New: Magnet and Mini power-ups, 41 new chest finds with Mythic tier, missions that pay out mid-ride, and a new start world each ride."
+ "sha256": "6f99d3c949eba64af8430789a6ab7dd6af7b9794a6a36bbf569157aedcb616c2",
+ "text": "Fairer scores from every start world, plus an optional anonymous player count."
 }
