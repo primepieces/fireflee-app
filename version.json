@@ -1,8 +1,8 @@
 {
- "code": 62,
- "name": "5.6.1",
- "apk": "Avalanimals-5.6.1.apk",
- "size": 17249157,
- "sha256": "e0ad8c38225e77d981c4675bccc606457d421fceb24f4603daa466fae138553a",
- "text": "Starts much faster, straight into the snow globe, now with a loading bar."
+ "code": 63,
+ "name": "5.6.2",
+ "apk": "Avalanimals-5.6.2.apk",
+ "size": 17253253,
+ "sha256": "1a550be5d1347ac14e9db86cebbd8d55c21fc8b48d2b271a3de37961dfea6a71",
+ "text": "Loops, caves and the loading screen run much smoother."
 }
