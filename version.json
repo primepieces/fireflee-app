@@ -1,8 +1,8 @@
 {
- "code": 63,
- "name": "5.6.2",
- "apk": "Avalanimals-5.6.2.apk",
+ "code": 64,
+ "name": "5.6.3",
+ "apk": "Avalanimals-5.6.3.apk",
  "size": 17253253,
- "sha256": "1a550be5d1347ac14e9db86cebbd8d55c21fc8b48d2b271a3de37961dfea6a71",
- "text": "Loops, caves and the loading screen run much smoother."
+ "sha256": "6cc5d05c777c88b622672c9eca5277f5b29bb3791995828ab29bc1ddef9be5a4",
+ "text": "Smoother loading and loops, and the glowing cracks on the Lava Cave floor are gone. Only real lava glows now."
 }
