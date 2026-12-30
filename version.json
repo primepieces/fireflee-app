@@ -1,8 +1,8 @@
 {
- "code": 64,
- "name": "5.6.3",
- "apk": "Avalanimals-5.6.3.apk",
- "size": 17253253,
- "sha256": "6cc5d05c777c88b622672c9eca5277f5b29bb3791995828ab29bc1ddef9be5a4",
- "text": "Smoother loading and loops, and the glowing cracks on the Lava Cave floor are gone. Only real lava glows now."
+ "code": 65,
+ "name": "5.7",
+ "apk": "Avalanimals-5.7.apk",
+ "size": 18494341,
+ "sha256": "192c3e23f6883fd4008a86200db2a9bdb0a6d1e99994ea961c940342570c3ea6",
+ "text": "New: Magnet and Mini power-ups, 41 new chest finds with Mythic tier, missions that pay out mid-ride, and a new start world each ride."
 }
