@@ -1,8 +1,8 @@
 {
- "code": 82,
- "name": "5.9.13",
- "apk": "Avalanimals-5.9.13.apk",
+ "code": 83,
+ "name": "5.9.14",
+ "apk": "Avalanimals-5.9.14.apk",
  "size": 21271643,
- "sha256": "38b26ce11fa4c9900d23baa843f34ef7bd309d8774852f896849cc347c805553",
- "text": "Smoother long rides. Blue crystals now fire your turbo, and the tower is free of obstacles."
+ "sha256": "5860e732a4e311abee5fc64ca471a31ab7fd7bbc9e17200566a400870da52d65",
+ "text": "Blue crystals now fire a much faster turbo, on the tower, gondolas and everywhere else."
 }
