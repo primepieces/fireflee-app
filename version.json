@@ -1,8 +1,8 @@
 {
- "code": 89,
- "name": "6.1.1",
- "apk": "Avalanimals-6.1.1.apk",
+ "code": 90,
+ "name": "6.1.2",
+ "apk": "Avalanimals-6.1.2.apk",
  "size": 21767326,
- "sha256": "b9e71bc75c4ebb00e0637baa6b39dcb888117d784ba0938a86e1f8b69590ee55",
- "text": "Smoother rides: rope swings, launches, dives and flying under arches no longer jerk"
+ "sha256": "a6542f85ff9f9f243e1fe7abef828ffdd2614c622f97a92dffc53bafa565f277",
+ "text": "Smoother snow globe while loading"
 }
