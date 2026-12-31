@@ -1,8 +1,8 @@
 {
- "code": 84,
- "name": "5.9.15",
- "apk": "Avalanimals-5.9.15.apk",
- "size": 21271643,
- "sha256": "d840a4440fd40ead1c9c774cf3e94cf0f828f05b6b4e539ab6b4b75339d0b961",
- "text": "The turbo on the gondolas is a little slower and easier to steer."
+ "code": 85,
+ "name": "5.9.16",
+ "apk": "Avalanimals-5.9.16.apk",
+ "size": 21742750,
+ "sha256": "5eea888d10bc2899eb5d55fdee8f3ffa669fb22fd4f9ca6ef303780049e2f23f",
+ "text": "New music for every region and its bosses"
 }
