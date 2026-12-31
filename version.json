@@ -1,8 +1,8 @@
 {
- "code": 85,
- "name": "5.9.16",
- "apk": "Avalanimals-5.9.16.apk",
+ "code": 86,
+ "name": "5.9.17",
+ "apk": "Avalanimals-5.9.17.apk",
  "size": 21742750,
- "sha256": "5eea888d10bc2899eb5d55fdee8f3ffa669fb22fd4f9ca6ef303780049e2f23f",
- "text": "New music for every region and its bosses"
+ "sha256": "49575bbccc0f64d99a3e662a258406539ffba65a7292f5a1f6a63e6a75676333",
+ "text": "New boss music"
 }
