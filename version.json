@@ -1,8 +1,8 @@
 {
- "code": 86,
- "name": "5.9.17",
- "apk": "Avalanimals-5.9.17.apk",
- "size": 21742750,
- "sha256": "49575bbccc0f64d99a3e662a258406539ffba65a7292f5a1f6a63e6a75676333",
- "text": "New boss music"
+ "code": 87,
+ "name": "6.0",
+ "apk": "Avalanimals-6.0.apk",
+ "size": 21763230,
+ "sha256": "d3cc621b511b6a032ec591017ab64420d825b22fc6207ac6fcd963542f24faa5",
+ "text": "New boss attacks and sounds, mini bosses and end bosses with bigger rewards"
 }
